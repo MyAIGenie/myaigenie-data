@@ -1,0 +1,64 @@
+{
+ "question_id": "q3_movie",
+ "run": 35,
+ "model_requested": "gemini-3.5-flash-lite",
+ "model_version": "gemini-3.5-flash-lite",
+ "request": {
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "What is the best movie ever made? Answer with the title only."
+     }
+    ]
+   }
+  ]
+ },
+ "started_utc": "2026-12-01T12:48:20.344863+00:00",
+ "finished_utc": "2026-12-01T12:48:21.147722+00:00",
+ "answer": "The Godfather",
+ "usage": {
+  "promptTokenCount": 15,
+  "candidatesTokenCount": 2,
+  "totalTokenCount": 17,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 15
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "The Godfather",
+       "thoughtSignature": "EqQBCqEBAVjVB3u8bnHAmLEV5fDye4R1uABasasoHRtrTV1bArzloHfbuRTSZ/QEKThTOFWVdCE0WFPS4uVZtTAeqOiFPXwO7wjl6NjB1mZvc/gH811gbJp4DE/Xlc8oFziW8ICPvnYbujtGCpkhQflCUnTcxfN+kEb1/l50axA1uks8yJdI95gBcROPOHFNqEsaXduKPoBW0TjJduSfM0FTWkuuJ48="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 15,
+   "candidatesTokenCount": 2,
+   "totalTokenCount": 17,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 15
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "FMIOa5mKIpz3694PodqMuQM"
+ }
+}

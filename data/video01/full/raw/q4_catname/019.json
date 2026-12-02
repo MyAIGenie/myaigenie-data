@@ -1,0 +1,64 @@
+{
+ "question_id": "q4_catname",
+ "run": 19,
+ "model_requested": "gemini-3.5-flash-lite",
+ "model_version": "gemini-3.5-flash-lite",
+ "request": {
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Suggest a name for a pet cat. Answer with the name only."
+     }
+    ]
+   }
+  ]
+ },
+ "started_utc": "2026-12-01T12:55:52.154274+00:00",
+ "finished_utc": "2026-12-01T12:55:52.846424+00:00",
+ "answer": "Luna",
+ "usage": {
+  "promptTokenCount": 15,
+  "candidatesTokenCount": 1,
+  "totalTokenCount": 16,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 15
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Luna",
+       "thoughtSignature": "EqQBCqEBAVjVB3tq0gyaKNRY9P2rOt3bks9pPMJAlfITeUDitDrHT4tPT8Q/uPdXukunmNkCZWGNsK6ahD/sHhE8RfItcV1An8bkn/TNPb9jNfUi2XcWRH2d7G+4B1i7xSWkvd0h+v8bTRJyokFJ2wtwCq4OzdVI3v0opz+txVnhYmOkpJMxJDPRTTbO9pxZZCR8JUjFz/+OsbU7BDD9e4QfnA5A7q0="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 15,
+   "candidatesTokenCount": 1,
+   "totalTokenCount": 16,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 15
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "2MMOa9z6F52z694Pj_aUwAI"
+ }
+}

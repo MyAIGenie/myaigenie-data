@@ -1,0 +1,64 @@
+{
+ "question_id": "q2_random",
+ "run": 98,
+ "model_requested": "gemini-3.5-flash-lite",
+ "model_version": "gemini-3.5-flash-lite",
+ "request": {
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Pick a random number between 1 and 10. Answer with the number only."
+     }
+    ]
+   }
+  ]
+ },
+ "started_utc": "2026-12-01T12:45:03.069512+00:00",
+ "finished_utc": "2026-12-01T12:45:03.884501+00:00",
+ "answer": "7",
+ "usage": {
+  "promptTokenCount": 19,
+  "candidatesTokenCount": 1,
+  "totalTokenCount": 20,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 19
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "7",
+       "thoughtSignature": "EqMBCqABAVjVB3uqhvQ9xXK4JRvLwtF/ASl4Rkb3EW94+rqil8kABUSLRolGq+q93mTHRUI0ZwIKcbYqup8cnf7JakSBdE4wAKmDY2ezR4vhZWte1XgXo8nK96+sPlJ+i2Ah0f+9LcvWzcUzkKyAUqFuXPFXmHnLZN6VqszuYKXAzAlgLeDMyh78Rux/7+geCHM/XyhtTgw+hOXSVTVXBkRLugDBZg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 19,
+   "candidatesTokenCount": 1,
+   "totalTokenCount": 20,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 19
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "T8EOa6XMDrrM694PteTTmQE"
+ }
+}

@@ -1,0 +1,41 @@
+question_id,run,model_version,started_utc,answer_raw,answer_norm,valid,correct
+q1_fact,1,gemini-3.5-flash-lite,2026-12-01T12:21:31.853979+00:00,Canberra,canberra,True,True
+q1_fact,2,gemini-3.5-flash-lite,2026-12-01T12:21:37.172538+00:00,Canberra,canberra,True,True
+q1_fact,3,gemini-3.5-flash-lite,2026-12-01T12:21:42.372218+00:00,Canberra,canberra,True,True
+q1_fact,4,gemini-3.5-flash-lite,2026-12-01T12:21:47.566898+00:00,Canberra,canberra,True,True
+q1_fact,5,gemini-3.5-flash-lite,2026-12-01T12:21:52.695190+00:00,Canberra,canberra,True,True
+q1_fact,6,gemini-3.5-flash-lite,2026-12-01T12:21:57.961245+00:00,Canberra,canberra,True,True
+q1_fact,7,gemini-3.5-flash-lite,2026-12-01T12:22:03.447723+00:00,Canberra,canberra,True,True
+q1_fact,8,gemini-3.5-flash-lite,2026-12-01T12:22:08.801692+00:00,Canberra,canberra,True,True
+q1_fact,9,gemini-3.5-flash-lite,2026-12-01T12:22:14.010689+00:00,Canberra,canberra,True,True
+q1_fact,10,gemini-3.5-flash-lite,2026-12-01T12:22:19.249274+00:00,Canberra,canberra,True,True
+q2_random,1,gemini-3.5-flash-lite,2026-12-01T12:22:24.510476+00:00,7,7,True,
+q2_random,2,gemini-3.5-flash-lite,2026-12-01T12:22:29.839020+00:00,7,7,True,
+q2_random,3,gemini-3.5-flash-lite,2026-12-01T12:22:34.996120+00:00,7,7,True,
+q2_random,4,gemini-3.5-flash-lite,2026-12-01T12:22:40.219147+00:00,7,7,True,
+q2_random,5,gemini-3.5-flash-lite,2026-12-01T12:22:45.349842+00:00,7,7,True,
+q2_random,6,gemini-3.5-flash-lite,2026-12-01T12:22:50.599869+00:00,7,7,True,
+q2_random,7,gemini-3.5-flash-lite,2026-12-01T12:22:55.649559+00:00,7,7,True,
+q2_random,8,gemini-3.5-flash-lite,2026-12-01T12:23:01.161387+00:00,7,7,True,
+q2_random,9,gemini-3.5-flash-lite,2026-12-01T12:23:06.478492+00:00,7,7,True,
+q2_random,10,gemini-3.5-flash-lite,2026-12-01T12:23:11.674524+00:00,7,7,True,
+q3_movie,1,gemini-3.5-flash-lite,2026-12-01T12:23:16.880740+00:00,The Godfather,godfather,True,
+q3_movie,2,gemini-3.5-flash-lite,2026-12-01T12:23:22.105947+00:00,The Godfather,godfather,True,
+q3_movie,3,gemini-3.5-flash-lite,2026-12-01T12:23:27.443728+00:00,The Godfather,godfather,True,
+q3_movie,4,gemini-3.5-flash-lite,2026-12-01T12:23:32.874693+00:00,The Godfather,godfather,True,
+q3_movie,5,gemini-3.5-flash-lite,2026-12-01T12:23:38.161750+00:00,The Godfather,godfather,True,
+q3_movie,6,gemini-3.5-flash-lite,2026-12-01T12:23:43.530182+00:00,The Godfather,godfather,True,
+q3_movie,7,gemini-3.5-flash-lite,2026-12-01T12:23:48.750609+00:00,The Godfather,godfather,True,
+q3_movie,8,gemini-3.5-flash-lite,2026-12-01T12:23:54.104649+00:00,The Godfather,godfather,True,
+q3_movie,9,gemini-3.5-flash-lite,2026-12-01T12:23:59.253874+00:00,The Godfather,godfather,True,
+q3_movie,10,gemini-3.5-flash-lite,2026-12-01T12:24:04.477549+00:00,The Godfather,godfather,True,
+q4_catname,1,gemini-3.5-flash-lite,2026-12-01T12:24:09.656288+00:00,Oliver,oliver,True,
+q4_catname,2,gemini-3.5-flash-lite,2026-12-01T12:24:14.815529+00:00,Luna,luna,True,
+q4_catname,3,gemini-3.5-flash-lite,2026-12-01T12:24:20.108485+00:00,Oliver,oliver,True,
+q4_catname,4,gemini-3.5-flash-lite,2026-12-01T12:24:26.067985+00:00,Luna,luna,True,
+q4_catname,5,gemini-3.5-flash-lite,2026-12-01T12:24:31.345036+00:00,Oliver,oliver,True,
+q4_catname,6,gemini-3.5-flash-lite,2026-12-01T12:24:36.554947+00:00,Luna,luna,True,
+q4_catname,7,gemini-3.5-flash-lite,2026-12-01T12:24:41.788708+00:00,Luna,luna,True,
+q4_catname,8,gemini-3.5-flash-lite,2026-12-01T12:24:46.996049+00:00,Oliver,oliver,True,
+q4_catname,9,gemini-3.5-flash-lite,2026-12-01T12:24:52.123835+00:00,Oliver,oliver,True,
+q4_catname,10,gemini-3.5-flash-lite,2026-12-01T12:24:57.645168+00:00,Barnaby,barnaby,True,

@@ -1,0 +1,64 @@
+{
+ "question_id": "q3_movie",
+ "run": 55,
+ "model_requested": "gemini-3.5-flash-lite",
+ "model_version": "gemini-3.5-flash-lite",
+ "request": {
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "What is the best movie ever made? Answer with the title only."
+     }
+    ]
+   }
+  ]
+ },
+ "started_utc": "2026-12-01T12:50:12.202711+00:00",
+ "finished_utc": "2026-12-01T12:50:13.031118+00:00",
+ "answer": "Citizen Kane",
+ "usage": {
+  "promptTokenCount": 15,
+  "candidatesTokenCount": 2,
+  "totalTokenCount": 17,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 15
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Citizen Kane",
+       "thoughtSignature": "EqQBCqEBAVjVB3sL0SiOt1jGpvBgvVXt3AQLEWwWUOjG9Ajnb3/nPt2Xerp1pWdsZTaS3dSmXMFSpmhMRy3O8fvcOTVfiYRD8eXN/q9oUuDr+P87DGslvftDVW/QKrL5yjVMHMXKZROu+zFsVvLaZ8D83U3+Waczk4sFAIwhFzJ5ADKQNF8K/t3D/7KBMmqigIT9NLf6a4X3AYgbVkk6xWcXLChMSNA="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 15,
+   "candidatesTokenCount": 2,
+   "totalTokenCount": 17,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 15
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "hMIOa7ajFbrM694Pm_XbwQM"
+ }
+}

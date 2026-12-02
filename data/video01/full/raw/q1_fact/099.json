@@ -1,0 +1,64 @@
+{
+ "question_id": "q1_fact",
+ "run": 99,
+ "model_requested": "gemini-3.5-flash-lite",
+ "model_version": "gemini-3.5-flash-lite",
+ "request": {
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "What is the capital of Australia? Answer with the city name only."
+     }
+    ]
+   }
+  ]
+ },
+ "started_utc": "2026-12-01T12:36:04.397189+00:00",
+ "finished_utc": "2026-12-01T12:36:05.609963+00:00",
+ "answer": "Canberra",
+ "usage": {
+  "promptTokenCount": 15,
+  "candidatesTokenCount": 2,
+  "totalTokenCount": 17,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 15
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Canberra",
+       "thoughtSignature": "EqQBCqEBAVjVB3szg/qOkP3RDmio2R6KF0DShhnMKGbevHOfp+MxowPbqTp7Vg+3hBWpkISHABOO84nhljao3awujUfaFX8vNvbOqlGeWnTKEiVJLlgt9EvJq5xqik5wY2XTTDBEO9301v/ghJGCbZXLTI1RswD++/942Eyjyuz7ZZspJUL7pECF2KZlfW+FsKtzX/rX3oSCCTwg1rtaNQbkMMhFTO4="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 15,
+   "candidatesTokenCount": 2,
+   "totalTokenCount": 17,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 15
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "NL8Oa9r6Iqbx4t4PttSKyAk"
+ }
+}
